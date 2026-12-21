@@ -1,0 +1,1 @@
+Build a program that writes ONE funny line (at most 280 characters): the excuse your cat gave for knocking it over, in the cat's own voice. Funny on first read, sharp twist, not sorry. One line only, English. Output: /output/entry.txt.
